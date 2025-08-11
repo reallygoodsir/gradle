@@ -1,0 +1,6 @@
+rootProject.name = 'gradle-payment-system'
+
+include 'web-app-payment'
+include 'web-app-users'
+include 'common'
+
